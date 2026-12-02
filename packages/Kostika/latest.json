@@ -1,10 +1,10 @@
 {
     "Package":  "Kostika",
-    "Version":  "1.0.12",
-    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.0.12/AnakhOn-Kostika-1.0.12-setup.exe",
-    "Sha256":  "96f269d3d4bd67809b291bf8fad3f8cbc0d82c29c60857264d7424fc039e2499",
-    "Size":  8363370,
-    "Date":  "2026-11-28",
-    "Notes":  "Facade check: a red mark when a glass unit refers to a glass or spacer missing from the catalog (its edge sections would be drawn without glass steps). Catalog: glass units IGU-47, IGU-47b, IGU-51b, IGU-47-1, IGUO-47b now use glass 6.6.4 - glass steps are back on the transom sections.",
-    "Sig":  "fZoj0L7DRBuRcsBYjNC7Aklj/9lpraVuzbRKl/ZPEQTU7/8AkQv91flDHa2TZxm4PHMZboDp98kbnERixITC1aKDfLbMpkXogJ+mw4of77GtJg4LWjjXVL7cmAOFUjiqzuq0lLkUeP5J1g/QiBfDPUvGTNKkozPdXg9iculX5aPPvss5moAG3BChQ3VyM49fKPd+XcEminJJ5plqh77svdIzFWktbZKCJBtPqg8dvfngcRq+Czm+uD8FRRxxprWgm5PatWP+AnGUKBenFdgpKq8dblPg/XCtXNVA6bI5a566G/wRMRJnB7h+TNnONwjTP9VyBD+1nVkyU/c1DaoW+A=="
+    "Version":  "1.0.13",
+    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.0.13/AnakhOn-Kostika-1.0.13-setup.exe",
+    "Sha256":  "99a607940c4e740259a293e1b84ee0d5101f40bcc04971b0a81c6339727fa472",
+    "Size":  8438026,
+    "Date":  "2026-12-02",
+    "Notes":  "• Code review fixes: safer saving of settings and models, cutting flags pieces longer than the bar\n• Accessories \u0027Both ends\u0027 on mullions\n• Transom sketches with Outside down, mullion tables aligned by top",
+    "Sig":  "Y0K+xnbXgpgPf8DenfLuuDnRA6aFVWkkb6++HMEJpdwBoeXe55ssyzXIK7olimH75M6ob0/8/v/+BW8XgcmpVMDk+CD+chiYG4OltKeJzh4A3QeWkP+t6+U6+ZRgeD8JpI2Misng4gHX7z+FeU7QFPKJymQ9x6ytk/rS5xoFKE3X2Pdo3t1fOCL102tnX7dArBHWztg3AIUReXMG8JeRrapH+7WHMfYJ9iNlKYiuyL2YqZFIH6uDsn26vAjGNfhry3I8b1QhQBNv3dpsv7SWiUhDYEdM1BuYffHYVvMaXNFR+lmjWcIn3Xgn6ye+6YzHxTFL102DFQ2gQdnP9eUsFA=="
 }
