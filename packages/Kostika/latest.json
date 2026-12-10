@@ -1,10 +1,10 @@
 {
     "Package":  "Kostika",
-    "Version":  "1.1.1",
-    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.1/AnakhOn-Kostika-1.1.1-setup.exe",
-    "Sha256":  "b13cef14f9bd1588d4ba635606718e6f0620552447a5dcfc45cb25c59db1520a",
-    "Size":  11046533,
+    "Version":  "1.1.2",
+    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.2/AnakhOn-Kostika-1.1.2-setup.exe",
+    "Sha256":  "46e8164728c4e226f3bb9299417795c34cb7bbba3472c93109a2af5e848dee51",
+    "Size":  11049588,
     "Date":  "2026-12-10",
-    "Notes":  "• Transom connections C1–C4 by the wall\u0027s profile system: on sections, cuts, transom stubs in mullions and in the specification\n• Spring connector picture next to the transom shop section\n• Identical walls: quantity per wall, documentation counts multiplied\n• Profile systems in the Catalog, palettes show only the wall\u0027s system\n• Catalog: double click on a preview opens the drawing, screw boss ray for transoms\n• Fixes: Central Fastener None from Group Edit, wall depth from the thickest filling",
-    "Sig":  "Jjq3SeKKVzd7TdC2X3BEc9/ExMcydyABZ2zhaNVihKqdos0AVFJDrrF2eWtM8ZI7xMdSI0bjZiyUs19a7AOg3rch8YrOPb1E+S9Em9ulhPIz6RpUASUkMFxBEHcGQUL9iexdZNV3yIA74qUqm4WOhqWnZFQRTGJ9RFaLMOlFV9M3XU7ZCXfCkGaxpm4fMns3IwdCSE/DahPmDAnNhZf38n4OVWEBe01oZST6Ik36T3jW6x/Vvo3syF1KKtXhS1FGfTESDqKo/1gZ8RCAoI0qyb8TNPri00WG1R6V6n9cURhy6o+KRdvFMMZcIicoY4kl/iK7/vOQTE8dnSr6GHKQcg=="
+    "Notes":  "• Fixed: AutoCAD could crash a few seconds after saving an element in the Catalog",
+    "Sig":  "UhuTXauAiNX+3x7G4QtWfKqmB9WaSUHUhxDqN8nd0OhFkEou/da5+jZN4QK1QCVGaVEXY2q/Hrt/hPNqmofzxnmVTm9RW8t7h4giAowbdSFwysa3uZKoj3wHxSlWQrB1Jff9+rjnxC9g+gQ8+OxihWUL2w/D8RnGgXWfaAy+90RObfnFufBjTP37m+zZHLESv7G8iZPy9CzMCtUcj/xKwfnuJDYuSmI+wXFCKQ5xXlI6trPt21trq8UOadFMKCddhIFLXH74XVepXMS3rgTLA41MZ4cqrFXPN7D9dUnHsE9d1k8IM1fNASUFk0mPdmycOd5kNckJgvs+PndMZ5/Uig=="
 }
