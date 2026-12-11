@@ -1,10 +1,10 @@
 {
     "Package":  "Kostika",
-    "Version":  "1.1.2",
-    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.2/AnakhOn-Kostika-1.1.2-setup.exe",
-    "Sha256":  "46e8164728c4e226f3bb9299417795c34cb7bbba3472c93109a2af5e848dee51",
-    "Size":  11049588,
-    "Date":  "2026-12-10",
-    "Notes":  "• Fixed: AutoCAD could crash a few seconds after saving an element in the Catalog",
-    "Sig":  "UhuTXauAiNX+3x7G4QtWfKqmB9WaSUHUhxDqN8nd0OhFkEou/da5+jZN4QK1QCVGaVEXY2q/Hrt/hPNqmofzxnmVTm9RW8t7h4giAowbdSFwysa3uZKoj3wHxSlWQrB1Jff9+rjnxC9g+gQ8+OxihWUL2w/D8RnGgXWfaAy+90RObfnFufBjTP37m+zZHLESv7G8iZPy9CzMCtUcj/xKwfnuJDYuSmI+wXFCKQ5xXlI6trPt21trq8UOadFMKCddhIFLXH74XVepXMS3rgTLA41MZ4cqrFXPN7D9dUnHsE9d1k8IM1fNASUFk0mPdmycOd5kNckJgvs+PndMZ5/Uig=="
+    "Version":  "1.1.3",
+    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.3/AnakhOn-Kostika-1.1.3-setup.exe",
+    "Sha256":  "e83e80c767cd6e9e45135b2514a156cc46011079e571dfe33b4eace7efaf452a",
+    "Size":  11056868,
+    "Date":  "2026-12-11",
+    "Notes":  "• Doors and windows: new Opening column in Catalog — top-hung, bottom-hung, tilt \u0026 turn, parallel, sliding; opening symbols on the facade\n• Sliding: leaves set in Edit Fillings (F = fixed, L / R = slides left / right), arrows on facade and plan, handles, interlock section at every leaf joint\n• Ribbon: Annotations panel now comes before Documents",
+    "Sig":  "EoHdcvezCXXzSJkAPR37CqbDiIV051JGuyP7h0FQOupgexeW+vKeJ/0NeoOtOCKfv32FH0qWWWCyIZ1jykfm/5zOFBL3hQcK5DdLTQT2ymPqNparMggnB1FRJvqISFV85XOcJMACe+HvU+3+Fssx2brl4g0zYhgZkdyIXikr1jCuZtxJVp0u+v43lBpo8AAeVpZG9KtFDHy4l6SXpB47Jpkm1gtSIwX+54m+lVWU7vOlXanmp4icM6ycA71Ic9255Gm6eKeVmAwTbFByDj0b02QZQqbnn6ysDTpR1cRIu3q9w3UAKtf5c2QtRPtUPv7BTTKstXGz+wy1GRo1fU6e8A=="
 }
