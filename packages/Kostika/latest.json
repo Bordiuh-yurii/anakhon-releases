@@ -1,10 +1,10 @@
 {
     "Package":  "Kostika",
-    "Version":  "1.1.4",
-    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.4/AnakhOn-Kostika-1.1.4-setup.exe",
-    "Sha256":  "0c478cb79c7cd3f976cebb8500e32bec024253b35047fff436c8440c160d5502",
-    "Size":  11312618,
-    "Date":  "2026-12-13",
-    "Notes":  "• New Openings sheets: windows and doors, saved as DWG and PDF\n• Glass unit sheets: short section marks on the glass; mullion sketches note doors only\n• Connections: palettes show only the types of the wall\u0027s own system (Extal / Klil), and the choice now changes after Apply\n• Gaskets are filled in automatically only from the wall\u0027s own system",
-    "Sig":  "hVrJOynLdf6bM159HhIAHZGsd95BGAbA1C6xYZWXYwbyXhGlzeIEhHeyiOnvmtoC16syRqE4DaDLkPDGFo7064jR95jzuYVyuVn3g6dHh2f1fhPPn5+xk8FqMxWpGsMCL393jGhVh1m8lOQGT3QqVPb5oOs3FzKqmH7p/+0cy+r+5gLgU32Ko9qLfyKF4fUBom0CSH4pKd6eTe7xYREv6ZMCiFfCgkc83SNnG8CtPz+hlcXXaYxlHrep0G1VL3iAxkdtxvkzxTKi5DsctTvH/K5pqQghGK3VxdKZTKE7i4dsRUM+3Hs6svr4JhcmJNfpR5D+O2k3mUwQF9qrUoT5lg=="
+    "Version":  "1.1.5",
+    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.5/AnakhOn-Kostika-1.1.5-setup.exe",
+    "Sha256":  "3ad304d1ce0991c2aa0e9f6bb9d5756e80a8a27c9d7edc428fb83edcb72e62b2",
+    "Size":  11396734,
+    "Date":  "2026-12-14",
+    "Notes":  "• Documentation: new set Pressure plates \u0026 covers at the facade, with its own A1 sheet (DWG + PDF), order list and cutting map\n• Edit Fillings: processing (cutouts, holes, slots) with full dimension chains on glass, panel and honeycomb drawings\n• Glass units: step dimensions on both sides\n• Catalog: walls follow a renamed article; a warning when an article is missing in the catalog\n• Exported drawings open without the background grid",
+    "Sig":  "En0IAQcljj4Iw29jmhRvP5pKslLhwNTYd/4s30paBLKNmJyn80dRm1QfpSsGVOqT2IvB/UN3cVdBWoie+b83lOsG9x1MbKfu5k8jnVd2Oh53fm/uV2fwGMCeaz6MBCnle/k6G+LvYifwiYPp5l/AG8ntgwfEmWnqIK6S99+bGsfSXm4xldsjJGmjKsysPNYqohAyCmV3SDd+tjB6UJiDrbghctaxesBH3pQI/bvy57/C9P68HF8vD/XfMEHy3ePD+UTYFgXZzrzLnax4Gkt42OhWzYX02BF2YZv8nmF6BdFH1/e2YuIWggWBcQxOghPwXtOZcTxaHIzh9OoE+0++xA=="
 }
