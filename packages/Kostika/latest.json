@@ -1,10 +1,10 @@
 {
     "Package":  "Kostika",
-    "Version":  "1.1.5",
-    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.5/AnakhOn-Kostika-1.1.5-setup.exe",
-    "Sha256":  "3ad304d1ce0991c2aa0e9f6bb9d5756e80a8a27c9d7edc428fb83edcb72e62b2",
-    "Size":  11396734,
-    "Date":  "2026-12-14",
-    "Notes":  "• Documentation: new set Pressure plates \u0026 covers at the facade, with its own A1 sheet (DWG + PDF), order list and cutting map\n• Edit Fillings: processing (cutouts, holes, slots) with full dimension chains on glass, panel and honeycomb drawings\n• Glass units: step dimensions on both sides\n• Catalog: walls follow a renamed article; a warning when an article is missing in the catalog\n• Exported drawings open without the background grid",
-    "Sig":  "En0IAQcljj4Iw29jmhRvP5pKslLhwNTYd/4s30paBLKNmJyn80dRm1QfpSsGVOqT2IvB/UN3cVdBWoie+b83lOsG9x1MbKfu5k8jnVd2Oh53fm/uV2fwGMCeaz6MBCnle/k6G+LvYifwiYPp5l/AG8ntgwfEmWnqIK6S99+bGsfSXm4xldsjJGmjKsysPNYqohAyCmV3SDd+tjB6UJiDrbghctaxesBH3pQI/bvy57/C9P68HF8vD/XfMEHy3ePD+UTYFgXZzrzLnax4Gkt42OhWzYX02BF2YZv8nmF6BdFH1/e2YuIWggWBcQxOghPwXtOZcTxaHIzh9OoE+0++xA=="
+    "Version":  "1.1.6",
+    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.6/AnakhOn-Kostika-1.1.6-setup.exe",
+    "Sha256":  "a34971577ddc67750a9f64fa3c5e8d0fd61be571674d7b7d929fb7c7b6733047",
+    "Size":  12033517,
+    "Date":  "2026-12-15",
+    "Notes":  "- Assistant: Undo all no longer removes your own later work; a plan stays in its own drawing\n- Assistant: faster voice input\n- Parts are offered by profile system; new profiles in the catalog\n- Renamed articles: purchased bar lengths and connectors follow the new article\n- Catalog: Drawings check fixes",
+    "Sig":  "G1ELKi5HBBYLh8hgZZtT9xXzgDicCucKFFK+AKMDPBHGYtdXga0seJeoEETYWb0UGpPBZfiYN/nVAfdOY9ahd7/Ifnj2ivEy1+ECHFCqL9apYV0IbZC7GDSnVrjb6k9yTyaxDSN8bxqL2cUtUhRJ8m4LZ8AUkFTBOih9cUQZkfzBqRN0axwCv9ZCl9qzyNJx/uj17GSVO+haa/4d7p+8sLtdUxpohVsYrxvlsDydgNJKzT7E69MFeGQPU2dXMvfeurywk21kdMPtH2gW+/UQVUHUbqYGOdFEPdg4zpbPWf7dRZ3kG8JazecTqM6oKBhMbTQVv1+NO1Qqj19+SdJR3g=="
 }
