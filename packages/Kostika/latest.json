@@ -1,10 +1,10 @@
 {
     "Package":  "Kostika",
-    "Version":  "1.1.7",
-    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.7/AnakhOn-Kostika-1.1.7-setup.exe",
-    "Sha256":  "88d165ec018a73f610d7abb9347f826949899112c6576a73fdac204ba9894618",
-    "Size":  12065781,
+    "Version":  "1.1.8",
+    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.8/AnakhOn-Kostika-1.1.8-setup.exe",
+    "Sha256":  "2abfe585ea838a80df1380ad9e8a226beeb0f8e4c60e0b208dec706f9849ae92",
+    "Size":  12420662,
     "Date":  "2026-12-15",
-    "Notes":  "Catalog: System column in element lists; every system element has its system; brackets and connectors renamed with the system code (Ex-...), old articles in projects update automatically.",
-    "Sig":  "D9Vzj1hngjgp1uaTlH7GBhXTH0wbK/ZxXFUIPTYB5MW9a4fkwP4v1kc5E6eupXR/IDqF4Dq193rG0G2O9vsNl3NWY8GZbmU/wHIqYTIoybabcXRMekQ19sHrYPyOfBXS/yMsXXt/mDdWS1GN7WSK0ADyGLUrv2PUHaYl0JYL0ft2BHVI7FkoJ/4VsAzHdu1cOnpY5JE/Qo0NM7wJjRqnDuOvJnQHUpzq18PrGGuLk+TJyMlcK2i1wGkE0mmqoAbuQN8wGQjr6XPuRYB3AzEjeRgTIU5O1Obh5talNr5G3noOg+PEf1Wg3I79exbW6hCK8t8xQ4AT2RNdTe5zlaamFg=="
+    "Notes":  "• Pressure plates \u0026 covers: no more AutoCAD crash on rebuild; the A1 sheet is made by Build / Rebuild Sheets (PDF also in the kit folder)n• Sections, structures, cells and set origins work in a shifted UCSn• No processing tags on filling sheets",
+    "Sig":  "P1WPwZfB5QMuCZuhLxIWo6WYgtxcG8Bf9GkO1D1+LOQo/xQDu/B14Qe9oYB6apCIPdI2GjYg7DyDtFDnCF9qxstfuJoYDpHVg9QNi0HrOxf5zAdya7ZyNSSrjeh9BZsGiNwjeJsPsZKDBWXxixk1GLDRHnWr8LjRHpSKhzIvz8MuqMAGNYWLcGWPLEoeAvLYzGWN6+G6VK4+STWXuH8zteOWgurlK1vDRwV7IXtwRheErNtaULj/yHK+SEFh+mF5uX4K/O9bphI6xgg+LU+oxhpUKb5nUbeMNaUvLYKVW5maGSa3GY2HWYacP/iQ9p14JV7Jr56Vi1O7U1mvVhlAsw=="
 }
