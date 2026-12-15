@@ -1,10 +1,10 @@
 {
     "Package":  "Kostika",
-    "Version":  "1.1.6",
-    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.6/AnakhOn-Kostika-1.1.6-setup.exe",
-    "Sha256":  "a34971577ddc67750a9f64fa3c5e8d0fd61be571674d7b7d929fb7c7b6733047",
-    "Size":  12033517,
+    "Version":  "1.1.7",
+    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.7/AnakhOn-Kostika-1.1.7-setup.exe",
+    "Sha256":  "88d165ec018a73f610d7abb9347f826949899112c6576a73fdac204ba9894618",
+    "Size":  12065781,
     "Date":  "2026-12-15",
-    "Notes":  "- Assistant: Undo all no longer removes your own later work; a plan stays in its own drawing\n- Assistant: faster voice input\n- Parts are offered by profile system; new profiles in the catalog\n- Renamed articles: purchased bar lengths and connectors follow the new article\n- Catalog: Drawings check fixes",
-    "Sig":  "G1ELKi5HBBYLh8hgZZtT9xXzgDicCucKFFK+AKMDPBHGYtdXga0seJeoEETYWb0UGpPBZfiYN/nVAfdOY9ahd7/Ifnj2ivEy1+ECHFCqL9apYV0IbZC7GDSnVrjb6k9yTyaxDSN8bxqL2cUtUhRJ8m4LZ8AUkFTBOih9cUQZkfzBqRN0axwCv9ZCl9qzyNJx/uj17GSVO+haa/4d7p+8sLtdUxpohVsYrxvlsDydgNJKzT7E69MFeGQPU2dXMvfeurywk21kdMPtH2gW+/UQVUHUbqYGOdFEPdg4zpbPWf7dRZ3kG8JazecTqM6oKBhMbTQVv1+NO1Qqj19+SdJR3g=="
+    "Notes":  "Catalog: System column in element lists; every system element has its system; brackets and connectors renamed with the system code (Ex-...), old articles in projects update automatically.",
+    "Sig":  "D9Vzj1hngjgp1uaTlH7GBhXTH0wbK/ZxXFUIPTYB5MW9a4fkwP4v1kc5E6eupXR/IDqF4Dq193rG0G2O9vsNl3NWY8GZbmU/wHIqYTIoybabcXRMekQ19sHrYPyOfBXS/yMsXXt/mDdWS1GN7WSK0ADyGLUrv2PUHaYl0JYL0ft2BHVI7FkoJ/4VsAzHdu1cOnpY5JE/Qo0NM7wJjRqnDuOvJnQHUpzq18PrGGuLk+TJyMlcK2i1wGkE0mmqoAbuQN8wGQjr6XPuRYB3AzEjeRgTIU5O1Obh5talNr5G3noOg+PEf1Wg3I79exbW6hCK8t8xQ4AT2RNdTe5zlaamFg=="
 }
