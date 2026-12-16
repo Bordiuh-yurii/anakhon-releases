@@ -1,10 +1,10 @@
 {
-    "Package": "Kostika",
-    "Version": "1.1.8",
-    "Url": "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.8/AnakhOn-Kostika-1.1.8-setup.exe",
-    "Sha256": "2abfe585ea838a80df1380ad9e8a226beeb0f8e4c60e0b208dec706f9849ae92",
-    "Size": 12420662,
-    "Date": "2026-12-15",
-    "Notes": "• Pressure plates & covers: no more AutoCAD crash on rebuild; the A1 sheet is made by Build / Rebuild Sheets (PDF also in the kit folder)\n• Documentation palette shows the cutting of the selected set and wall\n• Sections, structures, cells and set origins work in a shifted UCS\n• Section letters are unique per curtain wall\n• No processing tags on filling sheets",
-    "Sig": "P1WPwZfB5QMuCZuhLxIWo6WYgtxcG8Bf9GkO1D1+LOQo/xQDu/B14Qe9oYB6apCIPdI2GjYg7DyDtFDnCF9qxstfuJoYDpHVg9QNi0HrOxf5zAdya7ZyNSSrjeh9BZsGiNwjeJsPsZKDBWXxixk1GLDRHnWr8LjRHpSKhzIvz8MuqMAGNYWLcGWPLEoeAvLYzGWN6+G6VK4+STWXuH8zteOWgurlK1vDRwV7IXtwRheErNtaULj/yHK+SEFh+mF5uX4K/O9bphI6xgg+LU+oxhpUKb5nUbeMNaUvLYKVW5maGSa3GY2HWYacP/iQ9p14JV7Jr56Vi1O7U1mvVhlAsw=="
+    "Package":  "Kostika",
+    "Version":  "1.1.9",
+    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.9/AnakhOn-Kostika-1.1.9-setup.exe",
+    "Sha256":  "61384c49350955585e85f73d62dfcc99014b9124f6171dbf24f690b797aa8c43",
+    "Size":  12441605,
+    "Date":  "2026-12-16",
+    "Notes":  "• Cut glass supports: the plugin checks the cut size, not the full profile, when it decides whether a support fits the glass\n• Transoms set draws cut glass supports: hatched part, \u0027Cut off\u0027 note and dimensions of both parts\n• A document set no longer jumps over the next curtain wall; if there is not enough room, the walls to the right move as a whole",
+    "Sig":  "GwZEcm9KSdngyqEFIjbfBAZq5QNsKi4EEHPt65SKcMBnUPpjjktBTS5CrUIa6Q3lfwSobibSXr912mlVz94W9a7Mn/861jxjY8GqHRpSWKCQpl9g9U/tV53RCxuYDKtdgFLueFfuVanRAVmhc/Q/cnNFpvtxI6f8wN6r9a68UZX5W+Ig0me9E9bgq3cAx8w2EdCsDMJCcR4q192l0IDqvrFDngHLYFFVFMV6X7BCmJUdEf3k23oFspw5SzEN1fAeADRW2oLLGX27siBgNudz1Xnq90PSSPWNK02x6EUbP4pf/yKTGtUbvqsP6dhAPnu5BWl0mCrFDySPhBncx4NANA=="
 }
