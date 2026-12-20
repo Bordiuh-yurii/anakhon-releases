@@ -1,10 +1,10 @@
 {
     "Package":  "Kostika",
-    "Version":  "1.1.10",
-    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.10/AnakhOn-Kostika-1.1.10-setup.exe",
-    "Sha256":  "6d908584d5c06a3b022cc3ed9a28b253a11309fc7d21b157fa9be110ef9a4bfe",
-    "Size":  12747141,
-    "Date":  "2026-12-18",
-    "Notes":  "• Bottom transom: 50x50 bolt holes and the EPDM slot, by a tick in Edit Transoms or automatically by the gap (Settings, General). Shown on sections, cuts and in the transom table\n• Hints with pictures on palettes, in windows and on the ribbon (Settings, General, Hints)\n• Match Properties works between curtain walls of the same system in one drawing\n• Dummy mullions: a mullion hidden behind one continuous filling\n• Transom Cap can be set for the whole curtain wall\n• Pressure plates and covers on the layout are blocks with their marks",
-    "Sig":  "pMbxO7Ip2Y399a0w/tfg20NzUf2Rd1+YxOXPaREgvpm6wfiTPicnpo3ZDDgWqhGQbtpMfy2sxntK/k9AQqYO9ytGLPG8aWoVNw0TV9uYodQ/NI4odigxWHZ5MzSOdBSFjZe7pI+lv45P6ZzBhwgUN2TrnIITH8qsRxpC955KIiuRjtUMvVO17WesA6tvyKYaGFCSzNDrGp77MgcfxlgAx1pz/f4TVXaFmotWSG7EZ2qh60D4z8HFWhTEmEj0D81aMvdKuQa6PUfG4VbJyvSvEBfLxuddcs6IzmdiKazWB1pCICUIOqTJKFah6UTCQHiyrcjBBDNzlCkfFM8qnEjqgw=="
+    "Version":  "1.1.11",
+    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.11/AnakhOn-Kostika-1.1.11-setup.exe",
+    "Sha256":  "156879846511ef25f2feef12366c50aaf2a997bfbd5ab95a880ea0e9cbe34801",
+    "Size":  12755655,
+    "Date":  "2026-12-20",
+    "Notes":  "• A new documentation set moves everything that is in its way to the right: sets, next curtain walls, hidden and locked layers, objects drawn by hand\n• Area by opening is outlined automatically by the structures around the wall; a side with no structure goes along the frame\n• Blackening on glass sections is exactly as long as the step; single glass is ordered with blackening, not as a step unit\n• Glass that ends on a dummy mullion or transom is shown with its step; dummy members stand in line on facade sections\n• Saving a set: one window instead of two",
+    "Sig":  "jUF158YpSE7j+rsXArtdVQp5CWJQYZBOv5PXoHl2apOqDuARjEBHlCCCcycb1LKRYpdPrmSUdoT/oPkElNuoE6JPWAQdypnCaPjBE92wAWCm/KR15fDADdtJSh4ZeT11osd4s98phI4jPmYO9OXUk68GPuwTfpczhHl/IZCEYZLaAQ2rrJwGZnMVkhQE2Yv/+PrnHDjCmP9nB2v7s9M8k5J5uKUzyDJTMbGBVvaxcvgxs57oEu/qTsIG2QChKV3dlFbUnaOWuYyc8Xy62m4lcf1SUuLMfmNskXJ1RbCBOdFYmlOHh7142Q6xbSWx4apf8khSXDkBJnDpBshbQZUyZw=="
 }
