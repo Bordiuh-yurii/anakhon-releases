@@ -1,10 +1,10 @@
 {
     "Package":  "Kostika",
-    "Version":  "1.1.13",
-    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.13/AnakhOn-Kostika-1.1.13-setup.exe",
-    "Sha256":  "e40753b13d7829374f74041c8e1f37afb29d1457ee0f53b79bcbe76e682ced1f",
-    "Size":  13984289,
-    "Date":  "2026-12-29",
-    "Notes":  "• Klil: transoms go 18 mm into the mullion on each side (was 15). Press Rebuild on finished walls and build the documentation again\n• Transoms: correct quantity under every sketch; whole millimetres in details, tables and cutting maps\n• Changing a filling type no longer changes gaskets of other fillings\n• Rebuild picks up changed bracket drawings; folders Aluminum Brackets and Steel Brackets\n• Connectors: short marks (C2-1) on their sheets and in mullion details\n• Mullion sections stand in the middle of spans; no automatic slot on the door side - press Auto slots again on walls with doors\n• Pressure plates and covers: only heights and axes on the scheme; separate cutting maps\n• Facade: level marks of transoms on the left only; on the right only when the levels differ\n• Catalog: tubes and angles of Extal, Klil, Profal and Saray",
-    "Sig":  "sJiZC2OSgAjId6TFTRTZs2IUYi7Ias9xYcDW+nCe0dajXMOgANCbTes/0aMyeVEtaZ+OowJuXa8rkaDtR2q3jCD+epqBNkd7XJETlBMcumy8nHJpitEiUbz7DrqtYomY08DG2y3ys3tI3CP4h28e5CcBYcZC6gXjKlt7qVPlbv12oJ8aW3Ddt1P6RoS354T7lBcmAQ1zCt2Jl3ZkU921HlCtWxVnlU7Gog34qJ4un//MNxE4r9tUQx51YbY/lNkTqg6zF2rTpw7/7h9CTS+PbT9g2BAzRSdYw06LETsy/DIwvtXLWRnH03TjrbLeg9CWbqCwVjkp42NTYTFISj+r6A=="
+    "Version":  "1.1.14",
+    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.14/AnakhOn-Kostika-1.1.14-setup.exe",
+    "Sha256":  "6807f857b9f18a130210c161837cbe4ac4992b3b4c5e6a9e802d9c225d98f3d6",
+    "Size":  14048379,
+    "Date":  "2026-12-30",
+    "Notes":  "• Settings and the Recognize Grid palette draw the zero line (0.000) in a new empty drawing by themselves\n• Production folders keep only the latest files: when you add a curtain wall and build again, files with the shorter list of walls go to _previous (the last three versions are kept)\n• View frames follow their set when it moves or changes size, fit tightly around the view, and the title stays inside\n• Facade: level marks on the right only when the same level is not marked on the left\n• Pressure plates and covers: heights that do not overlap stand in one row",
+    "Sig":  "DiwwRMNgZx7dvTR9RGWVxxDwYaX6Nf6T4K7y50LQGwRMUWDRSJbM+oVyY8jHRSObe00RtwUok9MpHUxlqLudMc628Pu/DHxmU29Z67c07Gg9AFqA03+lC5uB7HyBwr5SPVMabiI897GHXSVUlaoqBoirzayS9pby2W2sFVK/FVnZPAGNvOpA5p2ti+rMow237eg9GPvrVEQV9l/5k8sICKY8+iKCjeF92+0FLYFzzzzpRdWVcT6aS3oN5C7SQxwmzwdyYY6OoCpH6F7lifsuEKGrCXHT078FLVIyje//i9xIHQLu7EWxtymM3pb/wvZqN1euVFhwCn8EqdEaZEmNNw=="
 }
