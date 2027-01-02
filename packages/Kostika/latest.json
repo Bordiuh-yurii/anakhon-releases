@@ -1,10 +1,10 @@
 {
     "Package":  "Kostika",
-    "Version":  "1.1.14",
-    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.14/AnakhOn-Kostika-1.1.14-setup.exe",
-    "Sha256":  "6807f857b9f18a130210c161837cbe4ac4992b3b4c5e6a9e802d9c225d98f3d6",
-    "Size":  14048379,
-    "Date":  "2026-12-30",
-    "Notes":  "• Settings and the Recognize Grid palette draw the zero line (0.000) in a new empty drawing by themselves\n• Production folders keep only the latest files: when you add a curtain wall and build again, files with the shorter list of walls go to _previous (the last three versions are kept)\n• View frames follow their set when it moves or changes size, fit tightly around the view, and the title stays inside\n• Facade: level marks on the right only when the same level is not marked on the left\n• Pressure plates and covers: heights that do not overlap stand in one row",
-    "Sig":  "DiwwRMNgZx7dvTR9RGWVxxDwYaX6Nf6T4K7y50LQGwRMUWDRSJbM+oVyY8jHRSObe00RtwUok9MpHUxlqLudMc628Pu/DHxmU29Z67c07Gg9AFqA03+lC5uB7HyBwr5SPVMabiI897GHXSVUlaoqBoirzayS9pby2W2sFVK/FVnZPAGNvOpA5p2ti+rMow237eg9GPvrVEQV9l/5k8sICKY8+iKCjeF92+0FLYFzzzzpRdWVcT6aS3oN5C7SQxwmzwdyYY6OoCpH6F7lifsuEKGrCXHT078FLVIyje//i9xIHQLu7EWxtymM3pb/wvZqN1euVFhwCn8EqdEaZEmNNw=="
+    "Version":  "1.1.15",
+    "Url":  "https://github.com/Bordiuh-yurii/anakhon-releases/releases/download/kostika-1.1.15/AnakhOn-Kostika-1.1.15-setup.exe",
+    "Sha256":  "b26ae1776cfaf1c641d57370a8eba555b88af98bf76d7bf0f9d37447e50b0c0e",
+    "Size":  14141052,
+    "Date":  "2027-01-02",
+    "Notes":  "• Assistant: ask it how something works, tell it to check a wall, or ask about a mark, an article or the selected elements. It finds elements by size, counts metres and square metres, and understands English, Russian and Hebrew\n• Messages in the command line are in English\n• Less on the ribbon: only the buttons you need for the Kostika package\n• Sheets of brackets in the same style as the other sets\n• Fixes in cuts, joints of mullions and saving of the model",
+    "Sig":  "baKgVchz+j9klRzqM5hULrCtjeqj2kQbAQu7rEudxrQJ41TQgukygaFYbEoDdjPy3SmowTdqUfluMS3TPFKLTReIVVQCXnYwtifKWw+b2TYPcTVXcxnDVAK5hE0ka0bNQ7hv79DLZA45s6pcEQn91DsttIU0BUaRK5G7d9NcGfMeYc9/3MLif31maKJVtd/lVe67Q2+z5k61JlXWRnria630/SOyxjTvOh+hmCnIdsH2xAJDFN7lV5DNY3JXtu630FQ9oMTEGI91rUaONvknunAVjwuz30tu21ya7RG4di94wNbm/ArTjpep8bjre5NdOGb8riAy8TwOmrhf7Ay0fg=="
 }
